@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+.header h1 {
+    font-size: 3rem;
+}
+
+.header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.navbar {
+    background: #222;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin: 5px 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #00bcd4;
+}
+
+.section {
+    padding: 60px 20px;
+    max-width: 1000px;
+     margin: auto;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.section.light {
+    background-color: #fff;
+}
+
+/* Education */
+.education-list {
+    list-style: none;
+    text-align: center;
+}
+.education-list li {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+/* Skills & Interests */
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    list-style: none;
+    gap: 15px;
+    text-align: center;
+}
+
+.skills-list li {
+      background: #2a5298;
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Projects */
+.project-card {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+     border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.project-card a {
+    color: #2a5298;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Contact */
+#contact p {
+    text-align: center;
+    margin: 10px 0;
+}
+/* Footer */
+.footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2.2rem;
+    }
+}
